@@ -1,0 +1,140 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+  --Green-500: hsl(158, 36%, 37%);
+  --Green-700: hsl(158, 42%, 18%);
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--Cream);
+  font-family: Fraunces;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  border-radius: 1rem;
+  background-color: var(--White);
+}
+
+.mobileImg {
+  width: 100%;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+
+.desktopImg {
+  display: none;
+}
+
+.inner {
+  padding: 1rem 1rem 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  padding: 1.5rem 0 1.5rem 0;
+  font-family: "Montserrat";
+  letter-spacing: 5px;
+  color: var(--Grey);
+}
+
+.name {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 2.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.p {
+  margin-bottom: 1.25rem;
+  color: var(--Grey);
+  text-align: left;
+  font-size: 1rem;
+  font-family: "Montserrat";
+  line-height: 1.5rem;
+}
+
+.pricing {
+  display: flex;
+  gap: 1rem;
+}
+
+.current {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--Green-500);
+}
+.past {
+  color: var(--Grey);
+  align-self: center;
+  color: var(--Grey);
+  font-size: 1rem;
+}
+
+.btn {
+  margin: 1rem 0 2rem 0;
+  align-self: center;
+  padding: 1rem 2rem;
+  width: 100%;
+  border-radius: 0.5rem;
+  color: white;
+  background-color: var(--Green-500);
+  border: 0;
+  font-weight: 700;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn img {
+  width: 28px;
+  color: white;
+}
+
+.btn p {
+  align-self: center;
+}
+
+.btn:hover {
+  background-color: var(--Green-700);
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .card {
+    flex-direction: row;
+  }
+  .mobileImg {
+    display: none;
+  }
+
+  .img {
+    width: 50%;
+  }
+  .desktopImg {
+    display: inline;
+    width: 100%;
+    height: 100%;
+  }
+
+  .inner {
+    width: 50%;
+    padding-right: 4rem;
+    justify-content: center;
+  }
+}
