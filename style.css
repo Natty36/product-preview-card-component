@@ -1,6 +1,7 @@
 * {
   padding: 0;
   margin: 0;
+  box-sizing: border-box;
 }
 
 :root {
@@ -24,7 +25,7 @@ body {
 .card {
   display: flex;
   flex-direction: column;
-  width: 90%;
+  width: min(90vw, 37.5rem);
   border-radius: 1rem;
   background-color: var(--White);
 }
@@ -53,7 +54,7 @@ body {
 }
 
 .name {
-  font-size: 2.25rem;
+  font-size: clamp(2rem, 1.6rem + 1vw, 2.25rem);
   font-weight: 700;
   line-height: 2.25rem;
   margin-bottom: 1.25rem;
@@ -63,7 +64,7 @@ body {
   margin-bottom: 1.25rem;
   color: var(--Grey);
   text-align: left;
-  font-size: 1rem;
+  font-size: clamp(0.9375rem, 0.86rem + 0.2vw, 1rem);
   font-family: "Montserrat";
   line-height: 1.5rem;
 }
@@ -74,7 +75,7 @@ body {
 }
 
 .current {
-  font-size: 2.25rem;
+  font-size: clamp(2rem, 1.6rem + 1vw, 2.25rem);
   font-weight: 700;
   color: var(--Green-500);
 }
@@ -82,7 +83,7 @@ body {
   color: var(--Grey);
   align-self: center;
   color: var(--Grey);
-  font-size: 1rem;
+  font-size: clamp(0.9375rem, 0.86rem + 0.2vw, 1rem);
 }
 
 .btn {
@@ -118,6 +119,8 @@ body {
 @media (min-width: 768px) {
   .card {
     flex-direction: row;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
   }
   .mobileImg {
     display: none;
@@ -130,11 +133,13 @@ body {
     display: inline;
     width: 100%;
     height: 100%;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
   }
 
   .inner {
     width: 50%;
-    padding-right: 4rem;
+    padding-right: 2rem;
     justify-content: center;
   }
 }
